@@ -1,0 +1,294 @@
+        :root {
+            --primary: #659B45;
+            --primary-dark: #47752F;
+            --light-green: #EAF5E3;
+            --text: #202B1B;
+            --muted: #899384;
+            --border: #E8EEE3;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+
+            background:
+                radial-gradient(circle at 10% 15%, #E4F2D9, transparent 35%),
+                radial-gradient(circle at 90% 85%, #E5F0DC, transparent 35%),
+                #F8FAF6;
+        }
+
+        /* Login Card */
+
+        .login-card {
+            width: 100%;
+            max-width: 420px;
+
+            padding: 45px 38px;
+
+            background: rgba(255, 255, 255, 0.88);
+
+            border: 1px solid rgba(255,255,255,0.9);
+            border-radius: 28px;
+
+            box-shadow:
+                0 25px 70px rgba(53, 82, 37, 0.09),
+                0 5px 20px rgba(53, 82, 37, 0.04);
+
+            animation: appear 0.7s ease;
+            transition: 0.35s ease;
+        }
+
+        .login-card:hover {
+            transform: translateY(-4px);
+
+            box-shadow:
+                0 30px 80px rgba(53, 82, 37, 0.13);
+        }
+
+        /* Logo */
+
+        .logo {
+            width: 62px;
+            height: 62px;
+
+            margin: 0 auto 22px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: var(--light-green);
+            border-radius: 20px;
+
+            color: var(--primary-dark);
+            font-size: 28px;
+            font-weight: 800;
+
+            box-shadow: inset 0 0 0 1px #DCEBD3;
+        }
+
+        /* Heading */
+
+        .brand {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .brand-name {
+            color: var(--primary-dark);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .brand h1 {
+            margin-top: 14px;
+
+            font-size: 32px;
+            font-weight: 800;
+            letter-spacing: -1.3px;
+        }
+
+        .brand p {
+            margin-top: 10px;
+
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        /* Form */
+
+        .login-form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin: 17px 0 9px;
+
+            font-size: 12px;
+            font-weight: 700;
+            color: #475442;
+        }
+
+        input:not(.btn) {
+            width: 100%;
+            height: 52px;
+
+            padding: 0 16px;
+
+            background: #F8FAF7;
+
+            border: 1px solid var(--border);
+            border-radius: 13px;
+
+            outline: none;
+
+            font-family: inherit;
+            font-size: 13px;
+            color: var(--text);
+
+            transition: 0.3s ease;
+        }
+
+        input::placeholder {
+            color: #AAB3A3;
+        }
+
+        input:not(.btn):hover {
+            border-color: #BBD4AC;
+        }
+
+        input:not(.btn):focus {
+            background: white;
+            border-color: var(--primary);
+
+            box-shadow: 0 0 0 4px rgba(101,155,69,0.10);
+        }
+
+        /* Login Button */
+
+        .btn {
+            width: 100%;
+            height: 53px;
+
+            margin-top: 28px;
+
+            border: none;
+            border-radius: 14px;
+
+            background: linear-gradient(
+                135deg,
+                #7FB65D,
+                #568C38
+            );
+
+            color: white;
+
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 8px 20px rgba(86,140,56,0.22);
+
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+
+            background: linear-gradient(
+                135deg,
+                #6FA84F,
+                #477A2D
+            );
+
+            box-shadow:
+                0 12px 25px rgba(86,140,56,0.30);
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        /* Divider */
+
+        .divider {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+
+            margin: 30px 0;
+
+            color: #A5AE9F;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: #E9EEE5;
+        }
+
+        /* Signup */
+
+        .bottom-text {
+            text-align: center;
+
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .bottom-text a {
+            color: var(--primary-dark);
+
+            font-weight: 700;
+            text-decoration: none;
+
+            transition: 0.3s;
+        }
+
+        .bottom-text a:hover {
+            color: #83B65F;
+            text-decoration: underline;
+        }
+
+        /* Animation */
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(25px) scale(0.97);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* Mobile */
+
+        @media(max-width: 480px) {
+            body {
+                padding: 16px;
+            }
+
+            .login-card {
+                padding: 36px 24px;
+                border-radius: 23px;
+            }
+
+            .brand h1 {
+                font-size: 29px;
+            }
+        }
+
+        @media(prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+        }

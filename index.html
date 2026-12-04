@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="signup.css">
+
+</head>
+
+<body>
+
+    <div class="signup-card">
+
+        <div class="logo">✦</div>
+
+        <div class="heading">
+
+            <div class="subtitle">Create Account</div>
+
+            <h1>Join <span>Us Today!</span></h1>
+
+            <p>
+                Create your account and get started
+                with your journey.
+            </p>
+
+        </div>
+
+        <form class="signup-form" onsubmit="submitForm(event)">
+
+            <label for="name">Full Name</label>
+
+            <input
+                type="text"
+                placeholder="Enter your full name"
+                id="name"
+                autocomplete="name"
+                required
+            >
+
+            <label for="mail">Email Address</label>
+
+            <input
+                type="email"
+                placeholder="Enter your email"
+                id="mail"
+                autocomplete="email"
+                required
+            >
+
+            <label for="Contact">Contact Number</label>
+
+            <input
+                type="tel"
+                placeholder="Enter your contact number"
+                id="Contact"
+                autocomplete="tel"
+                required
+            >
+
+            <label for="Password">Password</label>
+
+            <input
+                type="password"
+                placeholder="Create a password"
+                id="Password"
+                autocomplete="new-password"
+                required
+                minlength="6"
+            >
+
+            <label for="ConfirmPassword">Confirm Password</label>
+
+            <input
+                type="password"
+                placeholder="Confirm your password"
+                id="ConfirmPassword"
+                autocomplete="new-password"
+                required
+            >
+
+            <button type="submit" class="btn">
+                Create Account →
+            </button>
+
+        </form>
+
+        <p class="bottom-text">
+            Already have an account?
+            <a href="login.html">Log In</a>
+        </p>
+
+    </div>
+
+   <script src="signup.js"></script>
+</body>
+</html>
